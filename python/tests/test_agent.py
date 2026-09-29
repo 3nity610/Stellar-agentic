@@ -31,6 +31,8 @@ from stellaragent.contracts import (
 )
 from stellaragent.types import NETWORK_CONFIGS, PayForAPIParams
 
+import utils.transport
+import utils.session
 # Same deterministic test keypair the TypeScript suite uses, so both sides
 # assert against the same address.
 TEST_SECRET = "SADQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQP54X"
